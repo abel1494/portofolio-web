@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { ProjectCarousel } from "@/components/portfolio/project-carousel";
+import { ProjectTransitionLink } from "@/components/portfolio/project-transition";
 import { getProjectBySlug } from "@/lib/portfolio-data";
 
 export const dynamic = "force-dynamic";
@@ -19,7 +20,10 @@ export default async function ProjectDetailPage({
     .filter(Boolean);
 
   return (
-    <div className="portfolio-root relative flex min-h-screen flex-col overflow-x-hidden">
+    <div
+      data-project-shell
+      className="app-open-shell portfolio-root relative flex min-h-screen flex-col overflow-x-hidden"
+    >
       <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden" aria-hidden="true">
         <div className="ambient-orb-sakura absolute -left-24 -top-24 h-[520px] w-[520px] rounded-full" />
         <div className="ambient-orb-plum absolute -right-32 bottom-[-120px] h-[560px] w-[560px] rounded-full" />
@@ -31,12 +35,15 @@ export default async function ProjectDetailPage({
             aria-label="Breadcrumb navigation"
             className="liquid-glass-sakura flex items-center justify-between rounded-full px-6 py-2.5"
           >
-            <a
+            <ProjectTransitionLink
               href="/#projects"
+              title={project.title}
+              imageUrl={project.thumbnailUrl}
+              mode="close"
               className="inline-flex items-center gap-1 text-sm font-medium text-pink-soft transition-colors hover:text-pink-light"
             >
               ← Back to Projects
-            </a>
+            </ProjectTransitionLink>
           </nav>
         </div>
       </header>

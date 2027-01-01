@@ -52,8 +52,8 @@ export function ProjectCarousel({ title, media, fallbackImage }: ProjectCarousel
 
   if (slides.length === 0) {
     return (
-      <div className="liquid-glass-sakura flex aspect-video w-full items-center justify-center rounded-[24px] text-4xl">
-        🌸
+      <div className="liquid-glass-sakura flex aspect-video w-full items-center justify-center rounded-[24px]">
+        <img src="/assets/logo-as.png" alt="" className="h-24 w-24 rounded-2xl object-contain" />
       </div>
     );
   }
@@ -150,7 +150,9 @@ export function ProjectCarousel({ title, media, fallbackImage }: ProjectCarousel
                   className="h-full w-full object-cover"
                 />
               ) : (
-                <span className="flex h-full w-full items-center justify-center bg-ink-low text-lg">🌸</span>
+                <span className="flex h-full w-full items-center justify-center bg-ink-low">
+                  <img src="/assets/logo-as.png" alt="" className="h-11 w-11 rounded-lg object-contain" />
+                </span>
               )}
               {slide.type === "video" ? (
                 <span className="absolute inset-0 flex items-center justify-center bg-ink/45 text-xl text-mist">

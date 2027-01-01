@@ -589,7 +589,9 @@ export function ProjectForm({ mode, projectId }: ProjectFormProps) {
                         {preview ? (
                           <img src={preview} alt={slide.altText ?? `Slide ${index + 1}`} className="h-full w-full object-cover" />
                         ) : (
-                          <span className="flex h-full w-full items-center justify-center text-lg">🌸</span>
+                          <span className="flex h-full w-full items-center justify-center">
+                            <img src="/assets/logo-as.png" alt="" className="h-11 w-11 rounded-lg object-contain" />
+                          </span>
                         )}
                         {slide.type === "video" ? (
                           <span className="absolute inset-0 flex items-center justify-center bg-ink/40 text-2xl text-mist">

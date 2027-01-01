@@ -129,7 +129,9 @@ export default function AdminProjectsPage() {
                       className="h-full w-full object-cover"
                     />
                   ) : (
-                    <span className="flex h-full w-full items-center justify-center text-lg">🌸</span>
+                    <span className="flex h-full w-full items-center justify-center">
+                      <img src="/assets/logo-as.png" alt="" className="h-10 w-10 rounded-lg object-contain" />
+                    </span>
                   )}
                 </div>
                 <div className="flex min-w-0 flex-col gap-1">

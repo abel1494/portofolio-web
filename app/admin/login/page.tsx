@@ -45,9 +45,13 @@ export default function AdminLoginPage() {
         <section className="liquid-glass-sakura flex w-full flex-col gap-6 rounded-[24px] p-8">
           <header className="flex flex-col items-center gap-2 text-center">
             <div className="inline-flex items-center gap-2">
-              <span className="text-2xl" aria-hidden="true">
-                🌸
-              </span>
+              <img
+                src="/assets/logo-as.png"
+                alt="AS Sakura Neural logo"
+                width={56}
+                height={56}
+                className="neon-glow-subtle h-14 w-14 rounded-2xl object-cover"
+              />
               <h1 className="text-2xl font-semibold leading-8 text-mist">Alsyabella CMS</h1>
             </div>
             <p className="text-[13px] leading-5 text-muted">

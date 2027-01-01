@@ -60,7 +60,13 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
           <div className="flex flex-col gap-8">
             <div className="flex items-center justify-between">
               <a href="/" className="inline-flex items-center gap-2 text-base font-semibold text-mist">
-                <span aria-hidden="true">🌸</span>
+                <img
+                  src="/assets/logo-as.png"
+                  alt="AS Sakura Neural logo"
+                  width={28}
+                  height={28}
+                  className="neon-glow-subtle h-7 w-7 rounded-lg object-cover"
+                />
                 <span>Alsyabella CMS</span>
               </a>
             </div>
