@@ -1,0 +1,17 @@
+{
+  "name": "alsyabella-portfolio-worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --config wrangler.toml",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc --noEmit",
+    "db:migrate:local": "wrangler d1 migrations apply portfolio-db --local --config wrangler.toml",
+    "db:migrate:remote": "wrangler d1 migrations apply portfolio-db --remote --config wrangler.toml"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "wrangler": "^4.0.0"
+  }
+}

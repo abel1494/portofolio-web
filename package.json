@@ -1,0 +1,30 @@
+{
+  "name": "alsyabella-portfolio-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "deploy": "PORTFOLIO_API_URL=${PORTFOLIO_API_URL:-https://alsyabella-portfolio-api.alsyaabellaaa.workers.dev} opennextjs-cloudflare build && opennextjs-cloudflare deploy",
+    "upload": "PORTFOLIO_API_URL=${PORTFOLIO_API_URL:-https://alsyabella-portfolio-api.alsyaabellaaa.workers.dev} opennextjs-cloudflare build && opennextjs-cloudflare upload",
+    "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@opennextjs/cloudflare": "^1.21.2",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tailwindcss": "4.3.5",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.177.0"
+  }
+}

@@ -1,0 +1,2 @@
+export const DEFAULT_PORTRAIT_URL =
+  "https://lh3.googleusercontent.com/aida/ALJJyrAz2fR_rWdFHfZJTyUImM3_s22ul-yjFBhKS_Nb0uMOdglxO0cM6yr62MPztUZgF3G6FukX9VCAEv2RKaCcKaGBG0AUPTb36gsOk8oJy04cJWjPg0fxHZyJW_MAc7oEEub4YIS2-tTaIM5QVP9GzwEgs9GE6ymT_xq-dzfWI_dXiF5GmAcwpoI5aINaM_GOACAZKuKDY3ze-M4Dj09CvA4-TPbslc8iXTN8G7yYNM-d1vVxv02xoZc";

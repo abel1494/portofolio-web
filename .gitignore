@@ -1,3 +1,26 @@
-shots/
-.taste-skill/
-index_2.html
+# Env & secrets
+.env
+.env.*
+!.env.example
+worker/.dev.vars
+
+# Node / Next.js
+node_modules/
+.next/
+.open-next/
+out/
+.turbo/
+next-env.d.ts
+*.tsbuildinfo
+cloudflare-env.d.ts
+
+# Cloudflare Worker local state
+.wrangler/
+worker/.wrangler/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

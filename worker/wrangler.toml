@@ -1,0 +1,19 @@
+name = "alsyabella-portfolio-api"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "portfolio-db"
+database_id = "557e3c6c-0fc1-49e3-bb52-e3eb217a9795"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "portfolio-media"
+
+[vars]
+ADMIN_EMAIL = "alsyaabellaaa@gmail.com"
+R2_PUBLIC_BASE_URL = ""
+CORS_ORIGINS = "https://portofolio-web.alsyaabellaaa.workers.dev,http://localhost:3100,http://127.0.0.1:3100"

@@ -1,0 +1,5 @@
+ADMIN_EMAIL=alsyaabellaaa@gmail.com
+ADMIN_PASSWORD=change-me-locally
+SESSION_SECRET=change-me-to-a-long-random-string
+R2_PUBLIC_BASE_URL=
+CORS_ORIGINS=http://localhost:3100,http://127.0.0.1:3100
